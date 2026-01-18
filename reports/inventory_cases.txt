@@ -1,0 +1,7 @@
+Inventory regression run at 2025-11-18 20:03:27
+
+TC01 :: PASS :: DB rows: 1, GUI rows: 1
+TC02 :: PASS :: duplicates in DB=2, GUI=2 (capture QMessageBox.warning in UI to assert warning text)
+TC03 :: PASS :: DB quantity=11, GUI quantity=11
+TC04 :: PASS :: DB rows remaining=0, GUI rows remaining=0
+TC05 :: PASS :: Search returned names=['TC05-Needle']
